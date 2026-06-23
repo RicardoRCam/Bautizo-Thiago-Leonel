@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invitación</title>
+
+<style>
+body{
+    background: linear-gradient(135deg,#1c1c1c,#4b2e83);
+    font-family: Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    color:white;
+}
+
+.contenedor{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:280px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+h2{
+    margin-top:0;
+}
+
+a{
+    color:#FFD700;
+    text-decoration:none;
+}
+</style>
+</head>
+<body>
+
+<div class="contenedor">
+
+    <div class="card">
+        <h2>💒 Ceremonia</h2>
+        <p>Parroquia San José</p>
+        <p>5:00 PM</p>
+        <a href="#">Ver ubicación</a>
+    </div>
+
+    <div class="card">
+        <h2>🥂 Recepción</h2>
+        <p>Salón Los Pinos</p>
+        <p>7:00 PM</p>
+        <a href="#">Ver ubicación</a>
+    </div>
+
+</div>
+
+</body>
+</html>
